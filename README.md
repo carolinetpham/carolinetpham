@@ -46,7 +46,7 @@ UX Engineer and recent Northeastern graduate with a B.S. in Computer Science and
 ## Connect With Me 🧩
 <p align="center">
   <a href="https://www.linkedin.com/in/carolinetpham/" target=_blank>
-    <img src="https://img.shields.io/badge/LinkedIn-caroline--t--pham-9BB58A?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-carolinetpham-9BB58A?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn"/>
   </a>
   &nbsp;
   <a href="mailto:carolinetpham@outlook.com" target=_blank>
